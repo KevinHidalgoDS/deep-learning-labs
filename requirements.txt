@@ -22,6 +22,8 @@ charset-normalizer==3.5.2
     # via requests
 cloudpickle==3.1.2
     # via joblib
+colorama==0.4.6
+    # via tqdm
 contourpy==1.4.0
     # via matplotlib
 cycler==0.12.1
@@ -126,6 +128,7 @@ numpy==2.5.2
     #   seaborn
     #   tensorboard
     #   tensorflow
+    #   tensorflow-hub
 numpy-typing-compat==20260602.2.5
     # via optype
 openpyxl==3.1.5
@@ -166,6 +169,7 @@ protobuf==7.36.2
     #   keras-tuner
     #   tensorboard
     #   tensorflow
+    #   tensorflow-hub
 pyaml==26.7.0
     # via scikit-optimize
 pyarrow==26.0.0
@@ -225,11 +229,19 @@ tensorboard-data-server==0.7.2
     # via tensorboard
 tensorflow==2.22.0rc0
     # via deep-learning-labs (pyproject.toml)
+tensorflow-hub==0.16.1
+    # via deep-learning-labs (pyproject.toml)
 termcolor==3.3.0
     # via tensorflow
+tf-keras==2.15.0
+    # via tensorflow-hub
 threadpoolctl==3.7.0
     # via scikit-learn
 torch==2.15.0
+    # via deep-learning-labs (pyproject.toml)
+torch-vision==0.1.6.dev0
+    # via deep-learning-labs (pyproject.toml)
+tqdm==4.70.1
     # via deep-learning-labs (pyproject.toml)
 typing-extensions==4.16.0
     # via

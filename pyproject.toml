@@ -11,7 +11,7 @@ dependencies = [
     "scikit-learn",
     "scikit-optimize",
     "seaborn", "pandas-stubs", "scipy-stubs", "tabulate",
-    "plotly", "pydantic", "tensorflow", "folium", "torch",
+    "plotly", "pydantic", "tensorflow", "tensorflow-hub", "setuptools<81", "folium", "torch",
     "pyarrow", "openpyxl", "keras_tuner", "tensorboard",
     "tqdm", "torch-vision"
 ]
