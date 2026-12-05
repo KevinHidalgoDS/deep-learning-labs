@@ -138,7 +138,7 @@ __azurite_db*__.json
 .vscode/
 .idea
 
-notebooks/follow_up/6/eng.csv
-notebooks/follow_up/6/Faces.zip
-notebooks/follow_up/6/movies_metadata.csv
-notebooks/follow_up/6/Text_Transformer_Encoder.ipynb
+./notebooks/follow_up/6/eng.csv
+./notebooks/follow_up/6/Faces.zip
+./notebooks/follow_up/6/movies_metadata.csv
+./notebooks/follow_up/6/Text_Transformer_Encoder.ipynb
