@@ -6,7 +6,9 @@
 #
 absl-py==2.5.1
     # via
+    #   keras
     #   keras-nightly
+    #   tensorboard
     #   tensorflow
 annotated-types==0.8.0
     # via pydantic
@@ -58,6 +60,7 @@ colorama==0.4.6
     #   pylint
     #   pytest
     #   taskipy
+    #   tqdm
 comm==0.2.3
     # via ipykernel
 contourpy==1.4.0
@@ -105,9 +108,13 @@ google-pasta==0.2.0
 griffelib==2.4.1
     # via mkdocstrings-python
 grpcio==1.85.0
-    # via tensorflow
+    # via
+    #   keras-tuner
+    #   tensorboard
+    #   tensorflow
 h5py==3.15.1
     # via
+    #   keras
     #   keras-nightly
     #   tensorflow
 idna==3.20
@@ -156,10 +163,16 @@ jupyterlab-pygments==0.3.0
     # via nbconvert
 jupytext==1.19.6
     # via mkdocs-jupyter
+keras==3.16.0
+    # via keras-tuner
 keras-nightly==3.16.0.dev2026102903
     # via tensorflow
+keras-tuner==1.4.8
+    # via deep-learning-labs (pyproject.toml)
 kiwisolver==1.5.1
     # via matplotlib
+kt-legacy==1.0.5
+    # via keras-tuner
 libclang==18.1.1
     # via tensorflow
 librt==0.16.0
@@ -173,6 +186,7 @@ markdown==3.11.2
     #   mkdocs-material
     #   mkdocstrings
     #   pymdown-extensions
+    #   tensorboard
 markdown-it-py==4.2.0
     # via
     #   jupytext
@@ -185,6 +199,7 @@ markupsafe==3.0.4
     #   mkdocs-autorefs
     #   mkdocstrings
     #   nbconvert
+    #   werkzeug
 matplotlib==3.11.2
     # via seaborn
 matplotlib-inline==0.2.2
@@ -235,6 +250,7 @@ mkdocstrings-python==2.0.10
     # via deep-learning-labs (pyproject.toml)
 ml-dtypes==0.6.0
     # via
+    #   keras
     #   keras-nightly
     #   tensorflow
 mpmath==1.3.0
@@ -249,7 +265,9 @@ mypy-extensions==1.1.0
     #   isort
     #   mypy
 namex==0.1.0
-    # via keras-nightly
+    # via
+    #   keras
+    #   keras-nightly
 narwhals==2.26.0
     # via
     #   plotly
@@ -275,6 +293,7 @@ numpy==2.5.2
     #   deep-learning-labs (pyproject.toml)
     #   folium
     #   h5py
+    #   keras
     #   keras-nightly
     #   matplotlib
     #   ml-dtypes
@@ -286,7 +305,9 @@ numpy==2.5.2
     #   scikit-optimize
     #   scipy
     #   seaborn
+    #   tensorboard
     #   tensorflow
+    #   tensorflow-hub
 numpy-typing-compat==20260602.2.5
     # via optype
 openpyxl==3.1.5
@@ -294,7 +315,9 @@ openpyxl==3.1.5
 opt-einsum==3.4.0
     # via tensorflow
 optree==0.20.0
-    # via keras-nightly
+    # via
+    #   keras
+    #   keras-nightly
 optype[numpy]==0.19.0
     # via scipy-stubs
 packaging==26.3
@@ -303,13 +326,16 @@ packaging==26.3
     #   build
     #   ipykernel
     #   jupytext
+    #   keras
     #   keras-nightly
+    #   keras-tuner
     #   matplotlib
     #   mkdocs
     #   nbconvert
     #   plotly
     #   pytest
     #   scikit-optimize
+    #   tensorboard
     #   tensorflow
     #   wheel
 paginate==0.5.7
@@ -330,7 +356,9 @@ pathspec==1.1.1
     #   mkdocs
     #   mypy
 pillow==12.3.0
-    # via matplotlib
+    # via
+    #   matplotlib
+    #   tensorboard
 pip-tools==7.6.2
     # via deep-learning-labs (pyproject.toml)
 platformdirs==4.13.5
@@ -348,7 +376,11 @@ pluggy==1.7.0
 prompt-toolkit==3.0.53
     # via ipython
 protobuf==7.36.2
-    # via tensorflow
+    # via
+    #   keras-tuner
+    #   tensorboard
+    #   tensorflow
+    #   tensorflow-hub
 psutil==6.1.1
     # via taskipy
 pure-eval==0.2.4
@@ -427,10 +459,13 @@ referencing==0.37.0
 requests==2.34.2
     # via
     #   folium
+    #   keras-tuner
     #   mkdocs-material
     #   tensorflow
 rich==15.0.0
-    # via keras-nightly
+    # via
+    #   keras
+    #   keras-nightly
 rpds-py==2026.9.1
     # via
     #   jsonschema
@@ -469,10 +504,18 @@ tabulate==0.10.0
     # via deep-learning-labs (pyproject.toml)
 taskipy==1.14.1
     # via deep-learning-labs (pyproject.toml)
+tensorboard==2.22.0
+    # via deep-learning-labs (pyproject.toml)
+tensorboard-data-server==0.7.2
+    # via tensorboard
 tensorflow==2.22.0rc0
+    # via deep-learning-labs (pyproject.toml)
+tensorflow-hub==0.16.1
     # via deep-learning-labs (pyproject.toml)
 termcolor==3.3.0
     # via tensorflow
+tf-keras==2.15.0
+    # via tensorflow-hub
 threadpoolctl==3.7.0
     # via scikit-learn
 tinycss2==1.5.1
@@ -483,10 +526,14 @@ tomlkit==0.15.2
     # via pylint
 torch==2.15.0
     # via deep-learning-labs (pyproject.toml)
+torch-vision==0.1.6.dev0
+    # via deep-learning-labs (pyproject.toml)
 tornado==6.6
     # via
     #   ipykernel
     #   jupyter-client
+tqdm==4.70.1
+    # via deep-learning-labs (pyproject.toml)
 traitlets==5.16.1
     # via
     #   ipykernel
@@ -525,6 +572,8 @@ webencodings==0.6.1
     # via
     #   bleach
     #   tinycss2
+werkzeug==3.1.9
+    # via tensorboard
 wheel==0.48.0
     # via
     #   astunparse
